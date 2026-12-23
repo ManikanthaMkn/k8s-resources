@@ -11,19 +11,19 @@ spec:
     driver: ebs.csi.aws.com
     fsType: ext4
     volumeHandle: vol-0b41186b1e073577b  #vol-0bf13dee8761db30b 1c
-# ---
-# apiVersion: v1
-# kind: PersistentVolumeClaim
-# metadata:
-#   name: ebs
-# spec:
-#   storageClassName: "" # Empty string must be explicitly set otherwise default StorageClass is used
-#   volumeName: ebs # This is the PV name
-#   accessModes:
-#   - ReadWriteOnce
-#   resources:
-#     requests:
-#       storage: 5Gi
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: ebs
+spec:
+  storageClassName: "" # Empty string must be explicitly set otherwise default StorageClass is used
+  volumeName: ebs # This is the PV name
+  accessModes:
+  - ReadWriteOnce
+  resources:
+    requests:
+      storage: 5Gi
 # ---
 # apiVersion: v1
 # kind: Pod
