@@ -15,10 +15,10 @@ spec:
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: ebs-ststic
+  name: ebs-static
 spec:
   storageClassName: "" # Empty string must be explicitly set otherwise default StorageClass is used
-  volumeName: ebs # This is the PV name
+  volumeName: ebs-static # This is the PV name
   accessModes:
   - ReadWriteOnce
   resources:
